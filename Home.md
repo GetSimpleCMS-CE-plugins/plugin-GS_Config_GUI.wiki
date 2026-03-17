@@ -11,4 +11,4 @@ If you have custom elements in your config, they are not touched.
 
      After adding to your plugins folder and activating, you will find the config. in your Settings page's Sidebar menu.
 
-<img width="1200" height="4043" alt="image" src="https://github.com/user-attachments/assets/b31dd44c-e3bf-4b1c-8d6e-8d5e4189ab0b" />
+<img width="1200" alt="image" src="https://github.com/user-attachments/assets/b31dd44c-e3bf-4b1c-8d6e-8d5e4189ab0b" />
